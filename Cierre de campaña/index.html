@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Fiesta de Bienvenida 🎉</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8; 
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      color: #fff;
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Fondo con fotos */
+    .fondo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+    .fondo img {
+      position: absolute;
+      width: 400px;
+      height: 260px;
+      object-fit: cover;
+      opacity: 0.75; 
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header {
+      position: relative;
+      z-index: 1;
+      background: rgba(212, 7, 7, 0.8);
+      color: white;
+      padding: 40px 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    
+    .btn {
+      position: relative;
+      z-index: 1;
+      display: inline-block;
+      background: #ff000d;
+      color: white;
+      padding: 12px 30px;
+      margin: 30px auto;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #e60000;
+    }
+
+    .ubicacion {
+      position: relative;
+      z-index: 1;
+      margin: 30px 0 50px;
+      font-size: 18px;
+    }
+
+    /* Botón Maps en verde */
+    .btn-maps {
+      display: inline-block;
+      background: #34a853; /* verde estilo Google */
+      color: white;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn-maps:hover {
+      background: #2c8c46;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fondo con 19 fotos en collage desordenado -->
+  <div class="fondo">
+    <img src="fotos/foto1.jpg"  style="top:5%; left:3%; transform:rotate(-4deg);">
+    <img src="fotos/foto2.jpg"  style="top:10%; left:30%; transform:rotate(6deg);">
+    <img src="fotos/foto3.jpg"  style="top:0%; left:60%; transform:rotate(-8deg);">
+    <img src="fotos/foto4.jpg"  style="top:15%; left:80%; transform:rotate(5deg);">
+
+    <img src="fotos/foto5.jpg"  style="top:35%; left:8%; transform:rotate(3deg);">
+    <img src="fotos/foto6.jpg"  style="top:28%; left:40%; transform:rotate(-7deg);">
+    <img src="fotos/foto7.jpg"  style="top:30%; left:70%; transform:rotate(4deg);">
+    <img src="fotos/foto8.jpg"  style="top:45%; left:55%; transform:rotate(-5deg);">
+
+    <img src="fotos/foto9.jpg"  style="top:55%; left:2%; transform:rotate(-6deg);">
+    <img src="fotos/foto10.jpg" style="top:58%; left:25%; transform:rotate(8deg);">
+    <img src="fotos/foto11.jpg" style="top:52%; left:80%; transform:rotate(-3deg);">
+    <img src="fotos/foto12.jpg" style="top:65%; left:50%; transform:rotate(5deg);">
+
+    <img src="fotos/foto13.jpg" style="top:72%; left:15%; transform:rotate(-9deg);">
+    <img src="fotos/foto14.jpg" style="top:75%; left:65%; transform:rotate(7deg);">
+    <img src="fotos/foto15.jpg" style="top:80%; left:35%; transform:rotate(-4deg);">
+    <img src="fotos/foto16.jpg" style="top:85%; left:5%; transform:rotate(6deg);">
+
+    <img src="fotos/foto17.jpg" style="top:90%; left:55%; transform:rotate(-6deg);">
+    <img src="fotos/foto18.jpg" style="top:95%; left:25%; transform:rotate(8deg);">
+    <img src="fotos/foto19.jpg" style="top:88%; left:75%; transform:rotate(-5deg);">
+  </div>
+
+  <header>
+    🎊 La juventud decide! acompáñanos en el cierre de nuestra campaña cmj nuevo liberalismo Cajicá.
+    <br> ¡Ven y sé parte del cambio!
+    <br> Una noche inolvidable te espera ✨
+  </header>
+
+  <!-- Botón de confirmar asistencia -->
+  <a class="btn" href="https://wa.me/573025326730?text=Hola,%20confirmo%20mi%20asistencia%20a%20la%20fiesta! 🎉" target="_blank">
+    Confirmar Asistencia ✅
+  </a>
+
+  <!-- Botón ubicación -->
+  <div class="ubicacion">
+    <a href="https://maps.app.goo.gl/bR3t5Qsqcj3doTe97?g_st=ac" target="_blank" class="btn-maps">
+      📍 Ver ubicación en Google Maps
+    </a>
+  </div>
+
+</body>
+</html>
